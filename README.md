@@ -1,4 +1,4 @@
-<img align="right" width="220" src="https://wsrv.nl/?url=raw.githubusercontent.com/steveespinoza/steveespinoza/main/pic.PNG&w=440&h=360&fit=cover&a=top" alt="Steve Espinoza" />
+<img align="right" width="220" src="https://wsrv.nl/?url=raw.githubusercontent.com/steveespinoza/steveespinoza/main/PIC.PNG&w=440&h=360&fit=cover&a=top" alt="Steve Espinoza" />
 
 <div align="left">
   <h1>Steve Espinoza</h1>
