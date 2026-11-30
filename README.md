@@ -78,5 +78,5 @@
 <br/>
 
 <div align="center">
-  <img width="100%" src="https://ghchart.rshah.org/0969da/steveespinoza" alt="Gráfico de contribuciones de Steve Espinoza"/>
+  <img width="100%" src="https://ghchart.rshah.org/0969da/steveespinoza?v=2" alt="Gráfico de contribuciones de Steve Espinoza"/>
 </div>
