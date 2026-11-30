@@ -73,29 +73,6 @@
 
 ---
 
-## Actualmente enfocado en
-
-<p align="left">
-  <a><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Automatización-1e3a5f?style=for-the-badge&labelColor=1e3a5f"/>
-    <img src="https://img.shields.io/badge/Automatización-e0f2fe?style=for-the-badge&labelColor=e0f2fe" alt="Automatización"/>
-  </picture></a>
-  <a><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Analítica_de_Datos-1e3a5f?style=for-the-badge&labelColor=1e3a5f"/>
-    <img src="https://img.shields.io/badge/Analítica_de_Datos-e0f2fe?style=for-the-badge&labelColor=e0f2fe" alt="Analítica de Datos"/>
-  </picture></a>
-  <a><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/QA_%2F_Testing-1e3a5f?style=for-the-badge&labelColor=1e3a5f"/>
-    <img src="https://img.shields.io/badge/QA_%2F_Testing-e0f2fe?style=for-the-badge&labelColor=e0f2fe" alt="QA / Testing"/>
-  </picture></a>
-  <a><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/IA_%2F_ML-1e3a5f?style=for-the-badge&labelColor=1e3a5f"/>
-    <img src="https://img.shields.io/badge/IA_%2F_ML-e0f2fe?style=for-the-badge&labelColor=e0f2fe" alt="IA / ML"/>
-  </picture></a>
-</p>
-
----
-
 ## Estadísticas del desarrollador
 
 <div align="center">
