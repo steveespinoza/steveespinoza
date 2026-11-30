@@ -78,5 +78,5 @@
 <br/>
 
 <div align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=steveespinoza&bg_color=ffffff&color=24292f&line=0969da&point=1a7f37&area=true&border_color=d0d7de" alt="Gráfico de actividad"/>
+  <img src="https://streak-stats.demolab.com?user=steveespinoza&theme=default&border=d0d7de&ring=0969da&fire=0969da&currStreakLabel=0969da&locale=es" alt="Racha de contribuciones"/>
 </div>
