@@ -78,5 +78,5 @@
 <br/>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=steveespinoza&theme=default&border=d0d7de&ring=0969da&fire=0969da&currStreakLabel=0969da&locale=es" alt="Racha de contribuciones"/>
+  <img width="100%" src="https://ghchart.rshah.org/0969da/steveespinoza" alt="Gráfico de contribuciones de Steve Espinoza"/>
 </div>
