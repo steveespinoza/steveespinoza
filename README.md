@@ -1,5 +1,4 @@
 <div align="left">
-  <code>&lt; Hello, world! /&gt;</code>
   <h1>Steve Espinoza</h1>
   <p><strong>Bachiller en Ingeniería Informática y de Sistemas</strong></p>
   <p>📍 Perú &nbsp;|&nbsp; Full-Stack Developer • Backend • Data • Cloud</p>
