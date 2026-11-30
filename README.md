@@ -6,13 +6,13 @@
 
 ---
 
-## 👋 Sobre mí
+## Sobre mí
 
 > Desarrollo soluciones para automatizar procesos, optimizar operaciones y construir aplicaciones web funcionales y escalables.
 
 ---
 
-## 🧱 Tech Stack
+## Tech Stack
 
 <table width="100%">
   <thead>
@@ -56,7 +56,7 @@
 
 ---
 
-## 🎯 Actualmente enfocado en
+## Actualmente enfocado en
 
 <p align="left">
   <img src="https://img.shields.io/badge/⚙️_Automatización-0f1d36?style=for-the-badge&labelColor=0f1d36" alt="Automatización"/>
@@ -68,7 +68,7 @@
 
 ---
 
-## 📊 Estadísticas del desarrollador
+## Estadísticas del desarrollador
 
 <div align="center">
   <img height="170em" src="https://github-readme-stats.vercel.app/api?username=steveespinoza&show_icons=true&bg_color=0d1117&border_color=1e293b&title_color=38bdf8&icon_color=38bdf8&text_color=c9d1d9&locale=es&include_all_commits=true" alt="Estadísticas de GitHub"/>
