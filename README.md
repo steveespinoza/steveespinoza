@@ -1,8 +1,12 @@
+<img align="right" width="220" src="https://wsrv.nl/?url=raw.githubusercontent.com/steveespinoza/steveespinoza/main/pic.PNG&w=440&h=360&fit=cover&a=top" alt="Steve Espinoza" />
+
 <div align="left">
   <h1>Steve Espinoza</h1>
   <p><strong>Bachiller en Ingeniería Informática y de Sistemas</strong></p>
-  <p>🇵🇪 Perú &nbsp;|&nbsp; Full-Stack Developer • Backend • Data • Cloud</p>
+  <p> Perú &nbsp;|&nbsp; Full-Stack Developer • Backend • Data • Cloud</p>
 </div>
+
+<br clear="right"/>
 
 ---
 
