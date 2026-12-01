@@ -76,14 +76,14 @@
 ## Estadísticas del desarrollador
 
 <div align="center">
-  <a><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=steveespinoza&show_icons=true&bg_color=00000000&border_color=30363d&title_color=58a6ff&icon_color=58a6ff&text_color=e6edf3&locale=es&commits_year=2026"/>
-    <img height="160" src="https://github-readme-stats.vercel.app/api?username=steveespinoza&show_icons=true&hide_rank=true&bg_color=00000000&border_color=d0d7de&title_color=0969da&icon_color=0969da&text_color=24292f&locale=es&commits_year=2026" alt="Estadísticas de GitHub"/>
-  </picture></a>
-  <a><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=steveespinoza&layout=compact&bg_color=00000000&border_color=30363d&title_color=58a6ff&text_color=e6edf3&locale=es"/>
-    <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=steveespinoza&layout=compact&bg_color=00000000&border_color=d0d7de&title_color=0969da&text_color=24292f&locale=es" alt="Lenguajes principales"/>
-  </picture></a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=steveespinoza&amp;show_icons=true&amp;hide_rank=true&amp;bg_color=00000000&amp;border_color=30363d&amp;title_color=58a6ff&amp;icon_color=58a6ff&amp;text_color=e6edf3&amp;locale=es&amp;commits_year=2026&amp;v=2" />
+    <img height="160" src="https://github-readme-stats.vercel.app/api?username=steveespinoza&amp;show_icons=true&amp;hide_rank=true&amp;bg_color=00000000&amp;border_color=d0d7de&amp;title_color=0969da&amp;icon_color=0969da&amp;text_color=24292f&amp;locale=es&amp;commits_year=2026&amp;v=2" alt="Estadísticas de GitHub" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=steveespinoza&amp;layout=compact&amp;bg_color=00000000&amp;border_color=30363d&amp;title_color=58a6ff&amp;text_color=e6edf3&amp;locale=es&amp;v=2" />
+    <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=steveespinoza&amp;layout=compact&amp;bg_color=00000000&amp;border_color=d0d7de&amp;title_color=0969da&amp;text_color=24292f&amp;locale=es&amp;v=2" alt="Lenguajes principales" />
+  </picture>
 </div>
 
 <br/>
