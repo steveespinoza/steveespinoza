@@ -41,10 +41,18 @@ Desarrollo soluciones para automatizar procesos, optimizar operaciones y constru
 
 ---
 
-## Estadísticas
+## Estadísticas y actividad
 
 <div align="center">
   <a href="https://github.com/steveespinoza">
     <img width="500" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=steveespinoza&amp;theme=tokyonight" alt="Estadísticas de GitHub de Steve Espinoza"/>
+  </a>
+</div>
+
+<br/>
+
+<div align="center">
+  <a href="https://github.com/steveespinoza">
+    <img width="100%" src="https://ghchart.rshah.org/58a6ff/steveespinoza?v=2" alt="Gráfico de actividad de Steve Espinoza"/>
   </a>
 </div>
