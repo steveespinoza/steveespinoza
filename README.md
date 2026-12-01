@@ -44,8 +44,8 @@ Desarrollo soluciones para automatizar procesos, optimizar operaciones y constru
 ## Estadísticas del desarrollador
 
 <div align="center">
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=steveespinoza&amp;theme=tokyonight" alt="Estadísticas de GitHub"/>
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=steveespinoza&amp;theme=tokyonight" alt="Lenguajes principales"/>
+  <img width="30%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=steveespinoza&amp;theme=tokyonight" alt="Estadísticas de GitHub"/>
+  <img width="30%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=steveespinoza&amp;theme=tokyonight" alt="Lenguajes principales"/>
 </div>
 
 <br/>
